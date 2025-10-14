@@ -1,0 +1,192 @@
+type: collection.insomnia.rest/5.0
+name: Loja Spricio
+meta:
+  id: wrk_316213dca33543cca2308504e18f634c
+  created: 1760450585999
+  modified: 1760450585999
+  description: ""
+collection:
+  - name: atividade
+    meta:
+      id: fld_40c27818fb18462786f0843741ed3ed8
+      created: 1755608222922
+      modified: 1755631311383
+      sortKey: -1755608222922
+      description: ""
+  - name: aula get
+    meta:
+      id: fld_ce2a04190c5544ccb6f9d50add4b2cfa
+      created: 1756233652244
+      modified: 1756233652244
+      sortKey: -1756233652244
+      description: ""
+  - name: atividades 0209
+    meta:
+      id: fld_a3ddc9805b344f29a654270f986e821f
+      created: 1756817598728
+      modified: 1756817598728
+      sortKey: -1756817598728
+      description: ""
+  - name: aula post
+    meta:
+      id: fld_61aaf3ac191249fb9fed1beb496965b4
+      created: 1757433958714
+      modified: 1757433958714
+      sortKey: -1757433958714
+      description: ""
+  - name: atividades 16/09
+    meta:
+      id: fld_cdd3b0d51e2f444fbd58b09130eb9eaa
+      created: 1758022595267
+      modified: 1758022595267
+      sortKey: -1758022595267
+      description: ""
+  - name: "lojaEspricio : Clientes"
+    meta:
+      id: fld_d4b8db9dade44e37afe551f1a8530c7f
+      created: 1760446125309
+      modified: 1760446125309
+      sortKey: -1760446125309
+      description: ""
+    children:
+      - url: localhost:8081/clientes
+        name: listar clientes
+        meta:
+          id: req_23449d422cd346fcae2e7115d3669ab6
+          created: 1760441566960
+          modified: 1760448748483
+          isPrivate: false
+          description: ""
+          sortKey: -1760447651248
+        method: GET
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nomeCliente": "Ana Carolina",
+            	"cpfCliente": "476.798.578-14"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8081/clientes
+        name: criar clientes
+        meta:
+          id: req_a489612d23ec408b9bbaa0ef316c2e00
+          created: 1760448753143
+          modified: 1760448782614
+          isPrivate: false
+          description: ""
+          sortKey: -1760447651348
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nomeCliente": "Ana Carolina",
+            	"cpfCliente": "476.798.578-14"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: "lojaEspricio : Produtos"
+    meta:
+      id: fld_6695575db0a14a0ca91c232b188e7bb0
+      created: 1760447680120
+      modified: 1760447680120
+      sortKey: -1760447680120
+      description: ""
+    children:
+      - url: localhost:8081/produtos
+        name: criar produtos
+        meta:
+          id: req_d711285b620f475b817d470af8e3774e
+          created: 1759256702894
+          modified: 1760448726682
+          isPrivate: false
+          description: ""
+          sortKey: -1760448390998
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nomeProduto": "Abobrinha",
+            	"precoProduto": 5.50
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.0
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8081/produtos
+        name: listar produtos
+        meta:
+          id: req_2ee7cec6df26409683100dd2d202b8a7
+          created: 1760448411074
+          modified: 1760448797419
+          isPrivate: false
+          description: ""
+          sortKey: -1760448391098
+        method: GET
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nomeProduto": "Abobrinha",
+            	"precoProduto": 5.50
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_7b642d2387cf414eaa79d566c1645df6
+    created: 1755607977448
+    modified: 1755607977448
+environments:
+  name: Base Environment
+  meta:
+    id: env_a40bcd1466e44ee7806ae891b237863d
+    created: 1755607977444
+    modified: 1755607977444
+    isPrivate: false

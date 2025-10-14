@@ -16,7 +16,7 @@ const produtoModel = {
             throw error;// passa o erro para o controller tratar
         }
     },
-    inserirProduto: async(nomeProduto, precoProduto)=>{
+    criarProduto: async(nomeProduto, precoProduto)=>{
         try {
             const pool = await getConnection();
 
@@ -36,9 +36,3 @@ const produtoModel = {
 }
 
 module.exports= {produtoModel}
-
-//async function teste(){
-    //const produtos = await produtoModel.buscarTodos();
-    //console.log(produtos);
-//}
-//teste();
